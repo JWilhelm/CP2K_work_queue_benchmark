@@ -1,0 +1,178 @@
+cpu-bind=MASK - n2cn0623, task  0  0 [3070212]: mask |BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB| set
+
+Note: the module "tools/cURL/7.86.0-GCCcore-12.2.0" cannot be unloaded because
+it was not loaded.
+
+$HOME/.bashrc: line 57: cdcalc: command not found
+nodes n2cn[0623-0624,0631,0646]
+== pr nodes 4 ranks_per_node 8 threads 1
+unittest exit 0
+RESULT    32   1   500.0       64000    0.9999    1.1855   1.186   15.50   17.33
+RESULT    32   1   500.0       64000    0.9999    1.0341   1.034    3.10    3.60
+RESULT    32   1   500.0       64000    0.9999    1.0347   1.035    3.16    3.48
+RESULT    32   1   500.0       64000    0.9999    1.0348   1.035    3.17    3.39
+RESULT    32   1   500.0       64000    0.9999    1.0342   1.034    3.11    3.52
+RESULT    32   1   100.0      320000    1.0000    2.3634   2.363   57.66   66.60
+RESULT    32   1   100.0      320000    1.0000    2.1203   2.120   52.80   61.61
+RESULT    32   1   100.0      320000    1.0000    2.1112   2.111   52.60   61.43
+RESULT    32   1   100.0      320000    1.0000    2.1194   2.119   52.78   61.76
+RESULT    32   1   100.0      320000    1.0000    2.1309   2.131   53.04   62.36
+== allocate nodes 4 ranks_per_node 8 threads 1
+unittest exit 0
+RESULT    32   1   500.0       64000    0.9999    1.0756   1.076    6.85    7.15
+RESULT    32   1   500.0       64000    0.9999    1.0208   1.021    1.84    2.02
+RESULT    32   1   500.0       64000    0.9999    1.0208   1.021    1.84    2.02
+RESULT    32   1   500.0       64000    0.9999    1.0208   1.021    1.84    2.08
+RESULT    32   1   500.0       64000    0.9999    1.0208   1.021    1.84    2.01
+RESULT    32   1   100.0      320000    1.0000    5.0038   5.004   80.00   84.83
+RESULT    32   1   100.0      320000    1.0000    4.9482   4.948   79.78   85.23
+RESULT    32   1   100.0      320000    1.0000    4.9486   4.949   79.78   85.01
+RESULT    32   1   100.0      320000    1.0000    4.9465   4.947   79.77   84.91
+RESULT    32   1   100.0      320000    1.0000    4.9485   4.949   79.78   85.04
+== simple nodes 4 ranks_per_node 8 threads 1
+unittest exit 0
+RESULT    32   1   500.0       64000    0.9999    1.0798   1.080    7.20    7.74
+RESULT    32   1   500.0       64000    0.9999    1.0208   1.021    1.84    2.02
+RESULT    32   1   500.0       64000    0.9999    1.0208   1.021    1.84    2.05
+RESULT    32   1   500.0       64000    0.9999    1.0208   1.021    1.84    2.03
+RESULT    32   1   500.0       64000    0.9999    1.0208   1.021    1.84    2.04
+RESULT    32   1   100.0      320000    1.0000    4.9861   4.986   79.93   84.96
+RESULT    32   1   100.0      320000    1.0000    4.9436   4.944   79.76   84.44
+RESULT    32   1   100.0      320000    1.0000    4.9442   4.944   79.76   84.76
+RESULT    32   1   100.0      320000    1.0000    4.9434   4.943   79.76   84.70
+RESULT    32   1   100.0      320000    1.0000    4.9456   4.946   79.77   84.77
+== pr nodes 4 ranks_per_node 4 threads 2
+unittest exit 0
+RESULT    16   2   500.0       64000    0.9999    1.1586   1.159   13.52   14.59
+RESULT    16   2   500.0       64000    0.9999    1.0194   1.019    1.71    1.80
+RESULT    16   2   500.0       64000    0.9999    1.0195   1.020    1.72    1.81
+RESULT    16   2   500.0       64000    0.9999    1.0196   1.020    1.72    1.82
+RESULT    16   2   500.0       64000    0.9999    1.0196   1.020    1.72    1.81
+RESULT    16   2   100.0      320000    1.0000    1.2662   1.266   20.95   21.89
+RESULT    16   2   100.0      320000    1.0000    1.1351   1.135   11.82   12.78
+RESULT    16   2   100.0      320000    1.0000    1.1364   1.136   11.92   12.84
+RESULT    16   2   100.0      320000    1.0000    1.1347   1.135   11.80   12.91
+RESULT    16   2   100.0      320000    1.0000    1.1366   1.137   11.95   12.81
+== allocate nodes 4 ranks_per_node 4 threads 2
+unittest exit 0
+RESULT    16   2   500.0       64000    0.9999    1.1196   1.120   10.50   10.70
+RESULT    16   2   500.0       64000    0.9999    1.0216   1.022    1.92    2.10
+RESULT    16   2   500.0       64000    0.9999    1.0215   1.022    1.91    2.04
+RESULT    16   2   500.0       64000    0.9999    1.0216   1.022    1.92    2.14
+RESULT    16   2   500.0       64000    0.9999    1.0216   1.022    1.92    2.05
+RESULT    16   2   100.0      320000    1.0000    3.3225   3.322   69.88   74.11
+RESULT    16   2   100.0      320000    1.0000    3.2329   3.233   69.05   72.96
+RESULT    16   2   100.0      320000    1.0000    3.2303   3.230   69.02   72.95
+RESULT    16   2   100.0      320000    1.0000    3.2321   3.232   69.04   72.99
+RESULT    16   2   100.0      320000    1.0000    3.2314   3.231   69.03   72.80
+== simple nodes 4 ranks_per_node 4 threads 2
+unittest exit 0
+RESULT    16   2   500.0       64000    0.9999    1.1096   1.110    9.70   10.05
+RESULT    16   2   500.0       64000    0.9999    1.0215   1.022    1.91    2.06
+RESULT    16   2   500.0       64000    0.9999    1.0216   1.022    1.92    2.07
+RESULT    16   2   500.0       64000    0.9999    1.0216   1.022    1.91    2.10
+RESULT    16   2   500.0       64000    0.9999    1.0216   1.022    1.91    2.08
+RESULT    16   2   100.0      320000    1.0000    3.3093   3.309   69.75   73.94
+RESULT    16   2   100.0      320000    1.0000    3.2300   3.230   69.02   72.88
+RESULT    16   2   100.0      320000    1.0000    3.2333   3.233   69.05   72.98
+RESULT    16   2   100.0      320000    1.0000    3.2344   3.234   69.06   73.32
+RESULT    16   2   100.0      320000    1.0000    3.2226   3.223   68.95   73.05
+== pr nodes 4 ranks_per_node 128 threads 1
+unittest exit 0
+[2026-12-29T12:55:51.852] error: *** STEP 35917630.19 ON n2cn0623 CANCELLED AT 2026-12-29T12:55:51 DUE to SIGNAL Killed ***
+[2026-12-29T12:55:53.154] error:  mpi/pmix_v4: _errhandler: n2cn0623 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.19:34]
+[2026-12-29T12:55:53.178] error:  mpi/pmix_v4: _errhandler: n2cn0646 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.19:417]
+[2026-12-29T12:55:53.186] error:  mpi/pmix_v4: _errhandler: n2cn0624 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.19:223]
+[2026-12-29T12:55:53.195] error:  mpi/pmix_v4: _errhandler: n2cn0631 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.19:290]
+srun: error: n2cn0623: tasks 0-127: Killed
+srun: error: n2cn0646: tasks 384-511: Killed
+srun: error: n2cn0631: tasks 256-383: Killed
+srun: error: n2cn0624: tasks 128-255: Killed
+[2026-12-29T12:56:54.387] error: *** STEP 35917630.20 ON n2cn0623 CANCELLED AT 2026-12-29T12:56:54 DUE to SIGNAL Killed ***
+[2026-12-29T12:56:55.687] error:  mpi/pmix_v4: _errhandler: n2cn0623 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.20:35]
+[2026-12-29T12:56:55.695] error:  mpi/pmix_v4: _errhandler: n2cn0624 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.20:135]
+[2026-12-29T12:56:55.718] error:  mpi/pmix_v4: _errhandler: n2cn0646 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.20:445]
+[2026-12-29T12:56:55.727] error:  mpi/pmix_v4: _errhandler: n2cn0631 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.20:288]
+srun: error: n2cn0623: tasks 0-127: Killed
+srun: error: n2cn0646: tasks 384-511: Killed
+srun: error: n2cn0624: tasks 128-255: Killed
+srun: error: n2cn0631: tasks 256-383: Killed
+== allocate nodes 4 ranks_per_node 128 threads 1
+unittest exit 0
+[2026-12-29T12:58:14.308] error: *** STEP 35917630.22 ON n2cn0623 CANCELLED AT 2026-12-29T12:58:14 DUE to SIGNAL Killed ***
+[2026-12-29T12:58:15.612] error:  mpi/pmix_v4: _errhandler: n2cn0624 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.22:145]
+[2026-12-29T12:58:15.616] error:  mpi/pmix_v4: _errhandler: n2cn0623 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.22:33]
+[2026-12-29T12:58:15.640] error:  mpi/pmix_v4: _errhandler: n2cn0646 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.22:483]
+[2026-12-29T12:58:15.647] error:  mpi/pmix_v4: _errhandler: n2cn0631 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.22:289]
+srun: error: n2cn0624: tasks 128-255: Killed
+srun: error: n2cn0623: tasks 0-127: Killed
+srun: error: n2cn0631: tasks 256-383: Killed
+srun: error: n2cn0646: tasks 384-511: Killed
+[2026-12-29T12:59:16.887] error: *** STEP 35917630.23 ON n2cn0623 CANCELLED AT 2026-12-29T12:59:16 DUE to SIGNAL Killed ***
+[2026-12-29T12:59:18.190] error:  mpi/pmix_v4: _errhandler: n2cn0623 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.23:55]
+[2026-12-29T12:59:18.190] error:  mpi/pmix_v4: _errhandler: n2cn0624 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.23:135]
+[2026-12-29T12:59:18.223] error:  mpi/pmix_v4: _errhandler: n2cn0646 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.23:451]
+[2026-12-29T12:59:18.228] error:  mpi/pmix_v4: _errhandler: n2cn0631 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.23:310]
+srun: error: n2cn0624: tasks 128-255: Killed
+srun: error: n2cn0623: tasks 0-127: Killed
+srun: error: n2cn0631: tasks 256-383: Killed
+srun: error: n2cn0646: tasks 384-511: Killed
+== simple nodes 4 ranks_per_node 128 threads 1
+unittest exit 0
+[2026-12-29T13:00:36.513] error: *** STEP 35917630.25 ON n2cn0623 CANCELLED AT 2026-12-29T13:00:36 DUE to SIGNAL Killed ***
+[2026-12-29T13:00:37.821] error:  mpi/pmix_v4: _errhandler: n2cn0623 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.25:36]
+[2026-12-29T13:00:37.829] error:  mpi/pmix_v4: _errhandler: n2cn0624 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.25:160]
+[2026-12-29T13:00:37.838] error:  mpi/pmix_v4: _errhandler: n2cn0631 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.25:277]
+[2026-12-29T13:00:37.852] error:  mpi/pmix_v4: _errhandler: n2cn0646 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.25:460]
+srun: error: n2cn0623: tasks 0-127: Killed
+srun: error: n2cn0646: tasks 384-511: Killed
+srun: error: n2cn0631: tasks 256-383: Killed
+srun: error: n2cn0624: tasks 128-255: Killed
+[2026-12-29T13:01:39.090] error: *** STEP 35917630.26 ON n2cn0623 CANCELLED AT 2026-12-29T13:01:39 DUE to SIGNAL Killed ***
+[2026-12-29T13:01:40.396] error:  mpi/pmix_v4: _errhandler: n2cn0624 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.26:146]
+[2026-12-29T13:01:40.397] error:  mpi/pmix_v4: _errhandler: n2cn0623 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.26:43]
+[2026-12-29T13:01:40.417] error:  mpi/pmix_v4: _errhandler: n2cn0631 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.26:309]
+[2026-12-29T13:01:40.421] error:  mpi/pmix_v4: _errhandler: n2cn0646 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917630.26:397]
+srun: error: n2cn0623: tasks 0-127: Killed
+srun: error: n2cn0624: tasks 128-255: Killed
+srun: error: n2cn0631: tasks 256-383: Killed
+srun: error: n2cn0646: tasks 384-511: Killed
+== pr nodes 4 ranks_per_node 16 threads 8
+unittest exit 0
+RESULT    64   8   500.0     1024000    1.0000    5.1107   5.111   80.41   88.37
+RESULT    64   8   500.0     1024000    1.0000    4.7088   4.709   78.76   87.35
+RESULT    64   8   500.0     1024000    1.0000    4.6932   4.693   78.69   87.26
+RESULT    64   8   500.0     1024000    1.0000    4.6941   4.694   78.69   86.95
+RESULT    64   8   500.0     1024000    1.0000    4.7038   4.704   78.73   87.03
+RESULT    64   8   100.0     5120000    1.0000   25.7273  25.727   96.11   97.70
+RESULT    64   8   100.0     5120000    1.0000   25.2260  25.226   96.03   97.66
+[2026-12-29T13:03:39.783] error: *** STEP 35917630.29 ON n2cn0623 CANCELLED AT 2026-12-29T13:03:39 DUE to SIGNAL Killed ***
+srun: error: n2cn0623: tasks 0-15: Killed
+srun: error: n2cn0624: tasks 16-31: Killed
+srun: error: n2cn0631: tasks 32-47: Killed
+srun: error: n2cn0646: tasks 48-63: Killed
+== allocate nodes 4 ranks_per_node 16 threads 8
+unittest exit 0
+[2026-12-29T13:04:45.287] error: *** STEP 35917630.31 ON n2cn0623 CANCELLED AT 2026-12-29T13:04:45 DUE to SIGNAL Killed ***
+srun: error: n2cn0623: tasks 0-15: Killed
+srun: error: n2cn0631: tasks 32-47: Killed
+srun: error: n2cn0646: tasks 48-63: Killed
+srun: error: n2cn0624: tasks 16-31: Killed
+[2026-12-29T13:05:45.587] error: *** STEP 35917630.32 ON n2cn0623 CANCELLED AT 2026-12-29T13:05:45 DUE to SIGNAL Killed ***
+srun: error: n2cn0623: tasks 0-15: Killed
+srun: error: n2cn0646: tasks 48-63: Killed
+srun: error: n2cn0631: tasks 32-47: Killed
+srun: error: n2cn0624: tasks 16-31: Killed
+== simple nodes 4 ranks_per_node 16 threads 8
+unittest exit 0
+[2026-12-29T13:06:51.113] error: *** STEP 35917630.34 ON n2cn0623 CANCELLED AT 2026-12-29T13:06:51 DUE to SIGNAL Killed ***
+srun: error: n2cn0623: tasks 0-15: Killed
+srun: error: n2cn0624: tasks 16-31: Killed
+srun: error: n2cn0631: tasks 32-47: Killed
+srun: error: n2cn0646: tasks 48-63: Killed
+[2026-12-29T13:07:51.418] error: *** STEP 35917630.35 ON n2cn0623 CANCELLED AT 2026-12-29T13:07:51 DUE to SIGNAL Killed ***
+srun: error: n2cn0623: tasks 0-15: Killed
+srun: error: n2cn0646: tasks 48-63: Killed
+srun: error: n2cn0624: tasks 16-31: Killed
+srun: error: n2cn0631: tasks 32-47: Killed
+ALL_DONE

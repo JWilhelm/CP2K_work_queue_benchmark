@@ -1,0 +1,271 @@
+cpu-bind=MASK - n2cn0238, task  0  0 [1682137]: mask |BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB| set
+flatpak: /opt/software/pc2/EB-SW/software/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/libostree-1.so.1)
+flatpak: /opt/software/pc2/EB-SW/software/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/librpmio.so.9)
+
+Note: the module "tools/cURL/7.86.0-GCCcore-12.2.0" cannot be unloaded because
+it was not loaded.
+
+$HOME/.bashrc: line 57: cdcalc: command not found
+nodes n2cn[0238,0252,0254,0284]
+== pr nodes 4 ranks_per_node 8 threads 1 hardware_atomics false chunk 1
+RESULT    32   1   500.0       64000    0.9999    1.1607   1.161   13.69   14.60
+RESULT    32   1   500.0       64000    0.9999    1.0359   1.036    3.29    3.55
+RESULT    32   1   500.0       64000    0.9999    1.0361   1.036    3.29    3.56
+== pr nodes 4 ranks_per_node 8 threads 1 hardware_atomics false chunk 1
+RESULT    32   1   100.0      320000    1.0000    2.3279   2.328   57.01   65.07
+RESULT    32   1   100.0      320000    1.0000    2.1749   2.175   53.99   63.12
+RESULT    32   1   100.0      320000    1.0000    2.1769   2.177   54.03   64.09
+== allocate nodes 4 ranks_per_node 8 threads 1 hardware_atomics false chunk 1
+RESULT    32   1   500.0       64000    0.9999    1.0859   1.086    7.72    8.45
+RESULT    32   1   500.0       64000    0.9999    1.0270   1.027    2.44    2.84
+RESULT    32   1   500.0       64000    0.9999    1.0270   1.027    2.44    2.78
+== allocate nodes 4 ranks_per_node 8 threads 1 hardware_atomics false chunk 1
+RESULT    32   1   100.0      320000    1.0000    5.0837   5.084   80.31   82.99
+RESULT    32   1   100.0      320000    1.0000    5.0923   5.092   80.35   82.95
+RESULT    32   1   100.0      320000    1.0000    5.0308   5.031   80.11   83.15
+== pr nodes 4 ranks_per_node 8 threads 1 hardware_atomics false chunk 10
+RESULT    32   1   500.0       64000    0.9999    1.1501   1.150   12.78   14.58
+RESULT    32   1   500.0       64000    0.9999    1.0064   1.006    0.31    0.34
+RESULT    32   1   500.0       64000    0.9999    1.0063   1.006    0.31    0.34
+== pr nodes 4 ranks_per_node 8 threads 1 hardware_atomics false chunk 10
+RESULT    32   1   100.0      320000    1.0000    1.1701   1.170   14.49   16.03
+RESULT    32   1   100.0      320000    1.0000    1.0166   1.017    1.57    1.76
+RESULT    32   1   100.0      320000    1.0000    1.0167   1.017    1.58    1.71
+== allocate nodes 4 ranks_per_node 8 threads 1 hardware_atomics false chunk 10
+RESULT    32   1   500.0       64000    0.9999    1.0654   1.065    5.82    6.66
+RESULT    32   1   500.0       64000    0.9999    1.0058   1.006    0.22    0.27
+RESULT    32   1   500.0       64000    0.9999    1.0059   1.006    0.23    0.28
+== allocate nodes 4 ranks_per_node 8 threads 1 hardware_atomics false chunk 10
+RESULT    32   1   100.0      320000    1.0000    1.0759   1.076    6.99    7.37
+RESULT    32   1   100.0      320000    1.0000    1.0119   1.012    1.11    1.29
+RESULT    32   1   100.0      320000    1.0000    1.0119   1.012    1.11    1.28
+== pr nodes 4 ranks_per_node 16 threads 8 hardware_atomics false chunk 1
+RESULT    64   8   500.0     1024000    1.0000    5.6760   5.676   82.36   89.40
+RESULT    64   8   500.0     1024000    1.0000    5.1629   5.163   80.62   87.93
+RESULT    64   8   500.0     1024000    1.0000    5.1596   5.160   80.61   88.10
+== pr nodes 4 ranks_per_node 16 threads 8 hardware_atomics false chunk 1
+[2026-12-29T13:09:20.480] error: *** STEP 35917802.9 ON n2cn0238 CANCELLED AT 2026-12-29T13:09:20 DUE to SIGNAL Killed ***
+srun: error: n2cn0238: tasks 0-15: Killed
+srun: error: n2cn0252: tasks 16-31: Killed
+srun: error: n2cn0254: tasks 32-47: Killed
+srun: error: n2cn0284: tasks 48-63: Killed
+== allocate nodes 4 ranks_per_node 16 threads 8 hardware_atomics false chunk 1
+[2026-12-29T13:09:50.792] error: *** STEP 35917802.10 ON n2cn0238 CANCELLED AT 2026-12-29T13:09:50 DUE to SIGNAL Killed ***
+srun: error: n2cn0254: tasks 32-47: Killed
+srun: error: n2cn0284: tasks 48-63: Killed
+srun: error: n2cn0252: tasks 16-31: Killed
+srun: error: n2cn0238: tasks 0-15: Killed
+== allocate nodes 4 ranks_per_node 16 threads 8 hardware_atomics false chunk 1
+[2026-12-29T13:10:21.087] error: *** STEP 35917802.11 ON n2cn0238 CANCELLED AT 2026-12-29T13:10:21 DUE to SIGNAL Killed ***
+srun: error: n2cn0254: tasks 32-47: Killed
+srun: error: n2cn0238: tasks 0-15: Killed
+srun: error: n2cn0284: tasks 48-63: Killed
+srun: error: n2cn0252: tasks 16-31: Killed
+== pr nodes 4 ranks_per_node 16 threads 8 hardware_atomics false chunk 10
+RESULT    64   8   500.0     1024000    1.0000    1.2604   1.260   20.28   22.98
+RESULT    64   8   500.0     1024000    1.0000    1.0176   1.018    1.22    1.54
+RESULT    64   8   500.0     1024000    1.0000    1.0347   1.035    2.90    3.23
+== pr nodes 4 ranks_per_node 16 threads 8 hardware_atomics false chunk 10
+RESULT    64   8   100.0     5120000    1.0000    1.6441   1.644   39.07   43.73
+RESULT    64   8   100.0     5120000    1.0000    1.0180   1.018    1.69    1.83
+RESULT    64   8   100.0     5120000    1.0000    1.0195   1.019    1.80    1.96
+== allocate nodes 4 ranks_per_node 16 threads 8 hardware_atomics false chunk 10
+RESULT    64   8   500.0     1024000    1.0000    7.4048   7.405   86.36   89.47
+RESULT    64   8   500.0     1024000    1.0000    6.9320   6.932   85.46   88.46
+RESULT    64   8   500.0     1024000    1.0000    6.8971   6.897   85.38   88.76
+== allocate nodes 4 ranks_per_node 16 threads 8 hardware_atomics false chunk 10
+[2026-12-29T13:11:28.797] error: *** STEP 35917802.15 ON n2cn0238 CANCELLED AT 2026-12-29T13:11:28 DUE to SIGNAL Killed ***
+srun: error: n2cn0238: tasks 0-15: Killed
+srun: error: n2cn0254: tasks 32-47: Killed
+srun: error: n2cn0284: tasks 48-63: Killed
+srun: error: n2cn0252: tasks 16-31: Killed
+== pr nodes 4 ranks_per_node 128 threads 1 hardware_atomics false chunk 1
+[2026-12-29T13:11:59.097] error: *** STEP 35917802.16 ON n2cn0238 CANCELLED AT 2026-12-29T13:11:59 DUE to SIGNAL Killed ***
+[2026-12-29T13:12:00.400] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.16:21]
+[2026-12-29T13:12:00.407] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.16:278]
+[2026-12-29T13:12:00.442] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.16:164]
+[2026-12-29T13:12:00.444] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.16:386]
+srun: error: n2cn0254: tasks 256-383: Killed
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0284: tasks 384-511: Killed
+srun: error: n2cn0252: tasks 128-255: Killed
+== pr nodes 4 ranks_per_node 128 threads 1 hardware_atomics false chunk 1
+[2026-12-29T13:12:31.696] error: *** STEP 35917802.17 ON n2cn0238 CANCELLED AT 2026-12-29T13:12:31 DUE to SIGNAL Killed ***
+[2026-12-29T13:12:32.999] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.17:22]
+[2026-12-29T13:12:33.006] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.17:303]
+[2026-12-29T13:12:33.032] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.17:480]
+[2026-12-29T13:12:33.044] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.17:156]
+srun: error: n2cn0254: tasks 256-383: Killed
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0284: tasks 384-511: Killed
+srun: error: n2cn0252: tasks 128-255: Killed
+== allocate nodes 4 ranks_per_node 128 threads 1 hardware_atomics false chunk 1
+[2026-12-29T13:13:04.307] error: *** STEP 35917802.18 ON n2cn0238 CANCELLED AT 2026-12-29T13:13:04 DUE to SIGNAL Killed ***
+[2026-12-29T13:13:05.615] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.18:18]
+[2026-12-29T13:13:05.618] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.18:290]
+[2026-12-29T13:13:05.643] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.18:434]
+[2026-12-29T13:13:05.650] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.18:144]
+srun: error: n2cn0284: tasks 384-511: Killed
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0254: tasks 256-383: Killed
+srun: error: n2cn0252: tasks 128-255: Killed
+== allocate nodes 4 ranks_per_node 128 threads 1 hardware_atomics false chunk 1
+[2026-12-29T13:13:36.897] error: *** STEP 35917802.19 ON n2cn0238 CANCELLED AT 2026-12-29T13:13:36 DUE to SIGNAL Killed ***
+[2026-12-29T13:13:38.208] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.19:33]
+[2026-12-29T13:13:38.209] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.19:288]
+[2026-12-29T13:13:38.235] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.19:159]
+[2026-12-29T13:13:38.235] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.19:403]
+srun: error: n2cn0254: tasks 256-383: Killed
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0284: tasks 384-511: Killed
+srun: error: n2cn0252: tasks 128-255: Killed
+== pr nodes 4 ranks_per_node 128 threads 1 hardware_atomics false chunk 10
+[2026-12-29T13:14:09.507] error: *** STEP 35917802.20 ON n2cn0238 CANCELLED AT 2026-12-29T13:14:09 DUE to SIGNAL Killed ***
+[2026-12-29T13:14:10.819] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.20:68]
+[2026-12-29T13:14:10.826] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.20:272]
+[2026-12-29T13:14:10.843] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.20:434]
+[2026-12-29T13:14:10.847] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.20:155]
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0252: tasks 128-255: Killed
+srun: error: n2cn0254: tasks 256-383: Killed
+srun: error: n2cn0284: tasks 384-511: Killed
+== pr nodes 4 ranks_per_node 128 threads 1 hardware_atomics false chunk 10
+[2026-12-29T13:14:42.067] error: *** STEP 35917802.21 ON n2cn0238 CANCELLED AT 2026-12-29T13:14:42 DUE to SIGNAL Killed ***
+[2026-12-29T13:14:43.370] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.21:5]
+[2026-12-29T13:14:43.382] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.21:276]
+[2026-12-29T13:14:43.397] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.21:405]
+[2026-12-29T13:14:43.417] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.21:144]
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0284: tasks 384-511: Killed
+srun: error: n2cn0254: tasks 256-383: Killed
+srun: error: n2cn0252: tasks 128-255: Killed
+== allocate nodes 4 ranks_per_node 128 threads 1 hardware_atomics false chunk 10
+[2026-12-29T13:15:14.650] error: *** STEP 35917802.22 ON n2cn0238 CANCELLED AT 2026-12-29T13:15:14 DUE to SIGNAL Killed ***
+[2026-12-29T13:15:15.962] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.22:48]
+[2026-12-29T13:15:15.986] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.22:486]
+[2026-12-29T13:15:15.990] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.22:161]
+[2026-12-29T13:15:15.999] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.22:280]
+srun: error: n2cn0252: tasks 128-255: Killed
+srun: error: n2cn0284: tasks 384-511: Killed
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0254: tasks 256-383: Killed
+== allocate nodes 4 ranks_per_node 128 threads 1 hardware_atomics false chunk 10
+[2026-12-29T13:15:47.232] error: *** STEP 35917802.23 ON n2cn0238 CANCELLED AT 2026-12-29T13:15:47 DUE to SIGNAL Killed ***
+[2026-12-29T13:15:48.544] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.23:20]
+[2026-12-29T13:15:48.549] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.23:260]
+[2026-12-29T13:15:48.568] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.23:434]
+[2026-12-29T13:15:48.570] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.23:181]
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0254: tasks 256-383: Killed
+srun: error: n2cn0252: tasks 128-255: Killed
+srun: error: n2cn0284: tasks 384-511: Killed
+== pr nodes 4 ranks_per_node 8 threads 1 hardware_atomics true chunk 1
+RESULT    32   1   500.0       64000    0.9999    1.0980   1.098    8.75   11.74
+RESULT    32   1   500.0       64000    0.9999    1.0106   1.011    0.85    0.94
+RESULT    32   1   500.0       64000    0.9999    1.0107   1.011    0.86    0.94
+== pr nodes 4 ranks_per_node 8 threads 1 hardware_atomics true chunk 1
+RESULT    32   1   100.0      320000    1.0000    1.1238   1.124   10.93   15.08
+RESULT    32   1   100.0      320000    1.0000    1.0468   1.047    4.37    4.71
+RESULT    32   1   100.0      320000    1.0000    1.0470   1.047    4.39    4.72
+== allocate nodes 4 ranks_per_node 8 threads 1 hardware_atomics true chunk 1
+RESULT    32   1   500.0       64000    0.9999    1.0537   1.054    4.90    6.04
+RESULT    32   1   500.0       64000    0.9999    1.0084   1.008    0.63    0.74
+RESULT    32   1   500.0       64000    0.9999    1.0084   1.008    0.63    0.75
+== allocate nodes 4 ranks_per_node 8 threads 1 hardware_atomics true chunk 1
+RESULT    32   1   100.0      320000    1.0000    1.0776   1.078    7.10    8.63
+RESULT    32   1   100.0      320000    1.0000    1.0329   1.033    3.09    3.63
+RESULT    32   1   100.0      320000    1.0000    1.0329   1.033    3.09    3.60
+== pr nodes 4 ranks_per_node 8 threads 1 hardware_atomics true chunk 10
+RESULT    32   1   500.0       64000    0.9999    1.0820   1.082    7.29    9.65
+RESULT    32   1   500.0       64000    0.9999    1.0038   1.004    0.09    0.10
+RESULT    32   1   500.0       64000    0.9999    1.0041   1.004    0.09    0.10
+== pr nodes 4 ranks_per_node 8 threads 1 hardware_atomics true chunk 10
+RESULT    32   1   100.0      320000    1.0000    1.0960   1.096    8.71   11.92
+RESULT    32   1   100.0      320000    1.0000    1.0050   1.005    0.43    0.46
+RESULT    32   1   100.0      320000    1.0000    1.0050   1.005    0.43    0.47
+== allocate nodes 4 ranks_per_node 8 threads 1 hardware_atomics true chunk 10
+RESULT    32   1   500.0       64000    0.9999    1.0493   1.049    4.37    5.46
+RESULT    32   1   500.0       64000    0.9999    1.0042   1.004    0.07    0.08
+RESULT    32   1   500.0       64000    0.9999    1.0042   1.004    0.07    0.08
+== allocate nodes 4 ranks_per_node 8 threads 1 hardware_atomics true chunk 10
+RESULT    32   1   100.0      320000    1.0000    1.0481   1.048    4.52    5.62
+RESULT    32   1   100.0      320000    1.0000    1.0039   1.004    0.32    0.37
+RESULT    32   1   100.0      320000    1.0000    1.0039   1.004    0.32    0.37
+== pr nodes 4 ranks_per_node 16 threads 8 hardware_atomics true chunk 1
+RESULT    64   8   500.0     1024000    1.0000    1.2192   1.219   17.69   20.50
+RESULT    64   8   500.0     1024000    1.0000    1.0056   1.006    0.26    0.28
+RESULT    64   8   500.0     1024000    1.0000    1.0056   1.006    0.26    0.28
+== pr nodes 4 ranks_per_node 16 threads 8 hardware_atomics true chunk 1
+RESULT    64   8   100.0     5120000    1.0000    1.2632   1.263   20.69   23.93
+RESULT    64   8   100.0     5120000    1.0000    1.0269   1.027    2.50    2.90
+RESULT    64   8   100.0     5120000    1.0000    1.0272   1.027    2.51    2.91
+== allocate nodes 4 ranks_per_node 16 threads 8 hardware_atomics true chunk 1
+RESULT    64   8   500.0     1024000    1.0000    1.2321   1.232   18.56   21.56
+RESULT    64   8   500.0     1024000    1.0000    1.0182   1.018    1.47    1.70
+RESULT    64   8   500.0     1024000    1.0000    1.0181   1.018    1.47    1.71
+== allocate nodes 4 ranks_per_node 16 threads 8 hardware_atomics true chunk 1
+RESULT    64   8   100.0     5120000    1.0000    2.7784   2.778   63.94   70.57
+RESULT    64   8   100.0     5120000    1.0000    2.5737   2.574   61.01   67.90
+RESULT    64   8   100.0     5120000    1.0000    2.5676   2.568   61.01   67.97
+== pr nodes 4 ranks_per_node 16 threads 8 hardware_atomics true chunk 10
+RESULT    64   8   500.0     1024000    1.0000    1.1855   1.186   15.09   17.66
+RESULT    64   8   500.0     1024000    1.0000    1.0055   1.006    0.04    0.07
+RESULT    64   8   500.0     1024000    1.0000    1.0055   1.006    0.04    0.08
+== pr nodes 4 ranks_per_node 16 threads 8 hardware_atomics true chunk 10
+RESULT    64   8   100.0     5120000    1.0000    1.2103   1.210   17.23   19.03
+RESULT    64   8   100.0     5120000    1.0000    1.0023   1.002    0.12    0.15
+RESULT    64   8   100.0     5120000    1.0000    1.0025   1.003    0.12    0.13
+== allocate nodes 4 ranks_per_node 16 threads 8 hardware_atomics true chunk 10
+RESULT    64   8   500.0     1024000    1.0000    1.2304   1.230   18.29   20.48
+RESULT    64   8   500.0     1024000    1.0000    1.0066   1.007    0.15    0.17
+RESULT    64   8   500.0     1024000    1.0000    1.0067   1.007    0.15    0.17
+== allocate nodes 4 ranks_per_node 16 threads 8 hardware_atomics true chunk 10
+RESULT    64   8   100.0     5120000    1.0000    1.2352   1.235   18.88   21.13
+RESULT    64   8   100.0     5120000    1.0000    1.0085   1.008    0.73    0.83
+RESULT    64   8   100.0     5120000    1.0000    1.0085   1.009    0.73    0.83
+== pr nodes 4 ranks_per_node 128 threads 1 hardware_atomics true chunk 1
+RESULT   512   1   500.0     1024000    1.0000   15.0553  15.055   93.35   96.88
+[2026-12-29T13:17:55.718] error: *** STEP 35917802.40 ON n2cn0238 CANCELLED AT 2026-12-29T13:17:55 DUE to SIGNAL Killed ***
+[2026-12-29T13:17:57.027] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.40:16]
+[2026-12-29T13:17:57.055] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.40:273]
+[2026-12-29T13:17:57.056] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.40:148]
+[2026-12-29T13:17:57.063] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.40:407]
+srun: error: n2cn0284: tasks 384-511: Killed
+srun: error: n2cn0252: tasks 128-255: Killed
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0254: tasks 256-383: Killed
+== pr nodes 4 ranks_per_node 128 threads 1 hardware_atomics true chunk 1
+[2026-12-29T13:18:28.286] error: *** STEP 35917802.41 ON n2cn0238 CANCELLED AT 2026-12-29T13:18:28 DUE to SIGNAL Killed ***
+[2026-12-29T13:18:29.593] error:  mpi/pmix_v4: _errhandler: n2cn0238 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.41:48]
+[2026-12-29T13:18:29.618] error:  mpi/pmix_v4: _errhandler: n2cn0284 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.41:405]
+[2026-12-29T13:18:29.628] error:  mpi/pmix_v4: _errhandler: n2cn0254 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.41:295]
+[2026-12-29T13:18:29.634] error:  mpi/pmix_v4: _errhandler: n2cn0252 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35917802.41:146]
+srun: error: n2cn0238: tasks 0-127: Killed
+srun: error: n2cn0284: tasks 384-511: Killed
+srun: error: n2cn0254: tasks 256-383: Killed
+srun: error: n2cn0252: tasks 128-255: Killed
+== allocate nodes 4 ranks_per_node 128 threads 1 hardware_atomics true chunk 1
+RESULT   512   1   500.0     1024000    1.0000    1.0344   1.034    2.91    4.70
+RESULT   512   1   500.0     1024000    1.0000    1.0154   1.015    1.22    1.50
+RESULT   512   1   500.0     1024000    1.0000    1.0157   1.016    1.26    1.56
+== allocate nodes 4 ranks_per_node 128 threads 1 hardware_atomics true chunk 1
+RESULT   512   1   100.0     5120000    1.0000    2.3684   2.368   57.66   65.42
+RESULT   512   1   100.0     5120000    1.0000    2.3508   2.351   57.41   65.13
+RESULT   512   1   100.0     5120000    1.0000    2.3507   2.351   57.41   65.25
+== pr nodes 4 ranks_per_node 128 threads 1 hardware_atomics true chunk 10
+RESULT   512   1   500.0     1024000    1.0000    1.0247   1.025    1.91    3.38
+RESULT   512   1   500.0     1024000    1.0000    1.0094   1.009    0.43    0.68
+RESULT   512   1   500.0     1024000    1.0000    1.0092   1.009    0.41    0.60
+== pr nodes 4 ranks_per_node 128 threads 1 hardware_atomics true chunk 10
+RESULT   512   1   100.0     5120000    1.0000    6.9279   6.928   85.56   90.99
+RESULT   512   1   100.0     5120000    1.0000    6.8857   6.886   85.47   91.74
+RESULT   512   1   100.0     5120000    1.0000    6.8826   6.883   85.47   90.86
+== allocate nodes 4 ranks_per_node 128 threads 1 hardware_atomics true chunk 10
+RESULT   512   1   500.0     1024000    1.0000    1.0248   1.025    1.80    3.58
+RESULT   512   1   500.0     1024000    1.0000    1.0063   1.006    0.13    0.16
+RESULT   512   1   500.0     1024000    1.0000    1.0065   1.006    0.13    0.17
+== allocate nodes 4 ranks_per_node 128 threads 1 hardware_atomics true chunk 10
+RESULT   512   1   100.0     5120000    1.0000    1.0256   1.026    2.25    3.97
+RESULT   512   1   100.0     5120000    1.0000    1.0071   1.007    0.59    0.70
+RESULT   512   1   100.0     5120000    1.0000    1.0080   1.008    0.61    0.73
+ALL_DONE

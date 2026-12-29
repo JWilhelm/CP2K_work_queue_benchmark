@@ -1,0 +1,204 @@
+cpu-bind=MASK - n2cn0258, task  0  0 [4106904]: mask |BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB| set
+flatpak: /opt/software/pc2/EB-SW/software/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/libostree-1.so.1)
+flatpak: /opt/software/pc2/EB-SW/software/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/librpmio.so.9)
+
+Note: the module "tools/cURL/7.86.0-GCCcore-12.2.0" cannot be unloaded because
+it was not loaded.
+
+$HOME/.bashrc: line 57: cdcalc: command not found
+nodes n2cn[0258,0266,0282,0286]
+unittest info 8x1 exit 0
+== info nodes 4 8x1 us 500 chunk 1
+RESULT    32   1   500.0       64000    0.9999    1.0516   1.052    4.72    5.82
+RESULT    32   1   500.0       64000    0.9999    1.0070   1.007    0.50    0.56
+RESULT    32   1   500.0       64000    0.9999    1.0070   1.007    0.50    0.56
+== info nodes 4 8x1 us 500 chunk 10
+RESULT    32   1   500.0       64000    0.9999    1.0468   1.047    4.15    5.39
+RESULT    32   1   500.0       64000    0.9999    1.0041   1.004    0.05    0.06
+RESULT    32   1   500.0       64000    0.9999    1.0041   1.004    0.05    0.06
+== info nodes 4 8x1 us 100 chunk 1
+RESULT    32   1   100.0      320000    1.0000    1.0712   1.071    6.56    7.91
+RESULT    32   1   100.0      320000    1.0000    1.0258   1.026    2.42    2.72
+RESULT    32   1   100.0      320000    1.0000    1.0258   1.026    2.42    2.69
+== info nodes 4 8x1 us 100 chunk 10
+RESULT    32   1   100.0      320000    1.0000    1.0477   1.048    4.50    5.64
+RESULT    32   1   100.0      320000    1.0000    1.0032   1.003    0.26    0.29
+RESULT    32   1   100.0      320000    1.0000    1.0032   1.003    0.26    0.29
+== pr nodes 4 8x1 us 500 chunk 1
+RESULT    32   1   500.0       64000    0.9999    1.2119   1.212   17.34   19.48
+RESULT    32   1   500.0       64000    0.9999    1.0347   1.035    3.17    3.63
+RESULT    32   1   500.0       64000    0.9999    1.0342   1.034    3.11    3.52
+== pr nodes 4 8x1 us 500 chunk 10
+RESULT    32   1   500.0       64000    0.9999    1.1338   1.134   11.55   13.02
+RESULT    32   1   500.0       64000    0.9999    1.0057   1.006    0.30    0.33
+RESULT    32   1   500.0       64000    0.9999    1.0062   1.006    0.31    0.35
+== pr nodes 4 8x1 us 100 chunk 1
+RESULT    32   1   100.0      320000    1.0000    2.3268   2.327   56.99   65.68
+RESULT    32   1   100.0      320000    1.0000    2.1811   2.181   54.12   63.30
+RESULT    32   1   100.0      320000    1.0000    2.2023   2.202   54.56   63.79
+== pr nodes 4 8x1 us 100 chunk 10
+RESULT    32   1   100.0      320000    1.0000    1.1679   1.168   14.33   15.72
+RESULT    32   1   100.0      320000    1.0000    1.0160   1.016    1.52    1.73
+RESULT    32   1   100.0      320000    1.0000    1.0156   1.016    1.48    1.65
+== pr_env nodes 4 8x1 us 500 chunk 1
+RESULT    32   1   500.0       64000    0.9999    1.0983   1.098    8.78   10.69
+RESULT    32   1   500.0       64000    0.9999    1.0104   1.010    0.83    0.90
+RESULT    32   1   500.0       64000    0.9999    1.0105   1.011    0.84    0.91
+== pr_env nodes 4 8x1 us 500 chunk 10
+RESULT    32   1   500.0       64000    0.9999    1.0931   1.093    8.24   12.94
+RESULT    32   1   500.0       64000    0.9999    1.0040   1.004    0.09    0.09
+RESULT    32   1   500.0       64000    0.9999    1.0039   1.004    0.09    0.09
+== pr_env nodes 4 8x1 us 100 chunk 1
+RESULT    32   1   100.0      320000    1.0000    1.1460   1.146   12.65   15.95
+RESULT    32   1   100.0      320000    1.0000    1.0456   1.046    4.27    4.62
+RESULT    32   1   100.0      320000    1.0000    1.0457   1.046    4.28    4.55
+== pr_env nodes 4 8x1 us 100 chunk 10
+RESULT    32   1   100.0      320000    1.0000    1.0930   1.093    8.45   10.97
+RESULT    32   1   100.0      320000    1.0000    1.0048   1.005    0.42    0.45
+RESULT    32   1   100.0      320000    1.0000    1.0049   1.005    0.42    0.46
+unittest info 16x8 exit 0
+== info nodes 4 16x8 us 500 chunk 1
+RESULT    64   8   500.0     1024000    1.0000    1.2470   1.247   19.52   22.67
+RESULT    64   8   500.0     1024000    1.0000    1.0150   1.015    1.17    1.33
+RESULT    64   8   500.0     1024000    1.0000    1.0149   1.015    1.18    1.34
+== info nodes 4 16x8 us 500 chunk 10
+RESULT    64   8   500.0     1024000    1.0000    1.2285   1.229   18.17   20.97
+RESULT    64   8   500.0     1024000    1.0000    1.0064   1.006    0.13    0.14
+RESULT    64   8   500.0     1024000    1.0000    1.0063   1.006    0.13    0.15
+== info nodes 4 16x8 us 100 chunk 1
+RESULT    64   8   100.0     5120000    1.0000    2.7778   2.778   63.94   70.59
+RESULT    64   8   100.0     5120000    1.0000    2.5632   2.563   60.94   67.76
+RESULT    64   8   100.0     5120000    1.0000    2.5623   2.562   60.93   67.88
+== info nodes 4 16x8 us 100 chunk 10
+RESULT    64   8   100.0     5120000    1.0000    1.2273   1.227   18.37   21.25
+RESULT    64   8   100.0     5120000    1.0000    1.0068   1.007    0.57    0.63
+RESULT    64   8   100.0     5120000    1.0000    1.0071   1.007    0.59    0.64
+== pr nodes 4 16x8 us 500 chunk 1
+RESULT    64   8   500.0     1024000    1.0000    5.1556   5.156   80.58   88.30
+RESULT    64   8   500.0     1024000    1.0000    4.6781   4.678   78.61   87.01
+RESULT    64   8   500.0     1024000    1.0000    4.6864   4.686   78.65   87.16
+== pr nodes 4 16x8 us 500 chunk 10
+RESULT    64   8   500.0     1024000    1.0000    1.2369   1.237   18.77   23.21
+RESULT    64   8   500.0     1024000    1.0000    1.0111   1.011    0.63    1.03
+RESULT    64   8   500.0     1024000    1.0000    1.0132   1.013    0.77    0.96
+== pr nodes 4 16x8 us 100 chunk 1
+[2026-12-29T14:46:38.297] error: *** STEP 35922895.20 ON n2cn0258 CANCELLED AT 2026-12-29T14:46:38 DUE to SIGNAL Killed ***
+srun: error: n2cn0258: tasks 0-15: Killed
+srun: error: n2cn0286: tasks 48-63: Killed
+srun: error: n2cn0266: tasks 16-31: Killed
+srun: error: n2cn0282: tasks 32-47: Killed
+== pr nodes 4 16x8 us 100 chunk 10
+RESULT    64   8   100.0     5120000    1.0000    1.5404   1.540   34.98   39.98
+RESULT    64   8   100.0     5120000    1.0000    1.0157   1.016    1.43    1.58
+RESULT    64   8   100.0     5120000    1.0000    1.0168   1.017    1.58    1.72
+== pr_env nodes 4 16x8 us 500 chunk 1
+RESULT    64   8   500.0     1024000    1.0000    1.2144   1.214   17.38   19.80
+RESULT    64   8   500.0     1024000    1.0000    1.0054   1.005    0.25    0.27
+RESULT    64   8   500.0     1024000    1.0000    1.0057   1.006    0.25    0.27
+== pr_env nodes 4 16x8 us 500 chunk 10
+RESULT    64   8   500.0     1024000    1.0000    1.1832   1.183   15.03   17.95
+RESULT    64   8   500.0     1024000    1.0000    1.0058   1.006    0.05    0.11
+RESULT    64   8   500.0     1024000    1.0000    1.0054   1.005    0.03    0.06
+== pr_env nodes 4 16x8 us 100 chunk 1
+RESULT    64   8   100.0     5120000    1.0000    1.2559   1.256   20.22   22.06
+RESULT    64   8   100.0     5120000    1.0000    1.0258   1.026    2.37    2.68
+RESULT    64   8   100.0     5120000    1.0000    1.0257   1.026    2.38    2.66
+== pr_env nodes 4 16x8 us 100 chunk 10
+RESULT    64   8   100.0     5120000    1.0000    1.2077   1.208   17.06   19.65
+RESULT    64   8   100.0     5120000    1.0000    1.0023   1.002    0.12    0.13
+RESULT    64   8   100.0     5120000    1.0000    1.0022   1.002    0.12    0.13
+unittest info 128x1 exit 0
+== info nodes 4 128x1 us 500 chunk 1
+RESULT   512   1   500.0     1024000    1.0000    1.0301   1.030    2.62    4.12
+RESULT   512   1   500.0     1024000    1.0000    1.0127   1.013    0.97    1.16
+RESULT   512   1   500.0     1024000    1.0000    1.0131   1.013    1.00    1.18
+== info nodes 4 128x1 us 500 chunk 10
+RESULT   512   1   500.0     1024000    1.0000    1.0236   1.024    1.82    3.30
+RESULT   512   1   500.0     1024000    1.0000    1.0060   1.006    0.10    0.12
+RESULT   512   1   500.0     1024000    1.0000    1.0061   1.006    0.11    0.13
+== info nodes 4 128x1 us 100 chunk 1
+RESULT   512   1   100.0     5120000    1.0000    2.3768   2.377   57.88   65.62
+RESULT   512   1   100.0     5120000    1.0000    2.3501   2.350   57.39   65.39
+RESULT   512   1   100.0     5120000    1.0000    2.3501   2.350   57.39   65.26
+== info nodes 4 128x1 us 100 chunk 10
+RESULT   512   1   100.0     5120000    1.0000    1.0232   1.023    2.16    4.42
+RESULT   512   1   100.0     5120000    1.0000    1.0056   1.006    0.46    0.53
+RESULT   512   1   100.0     5120000    1.0000    1.0058   1.006    0.47    0.55
+== pr nodes 4 128x1 us 500 chunk 1
+[2026-12-29T14:48:34.657] error: *** STEP 35922895.31 ON n2cn0258 CANCELLED AT 2026-12-29T14:48:34 DUE to SIGNAL Killed ***
+[2026-12-29T14:48:35.953] error:  mpi/pmix_v4: _errhandler: n2cn0258 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.31:37]
+[2026-12-29T14:48:35.967] error:  mpi/pmix_v4: _errhandler: n2cn0286 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.31:419]
+[2026-12-29T14:48:35.971] error:  mpi/pmix_v4: _errhandler: n2cn0266 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.31:145]
+[2026-12-29T14:48:35.995] error:  mpi/pmix_v4: _errhandler: n2cn0282 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.31:289]
+srun: error: n2cn0258: tasks 0-127: Killed
+srun: error: n2cn0266: tasks 128-255: Killed
+srun: error: n2cn0286: tasks 384-511: Killed
+srun: error: n2cn0282: tasks 256-383: Killed
+== pr nodes 4 128x1 us 500 chunk 10
+[2026-12-29T14:49:02.189] error: *** STEP 35922895.32 ON n2cn0258 CANCELLED AT 2026-12-29T14:49:02 DUE to SIGNAL Killed ***
+[2026-12-29T14:49:03.495] error:  mpi/pmix_v4: _errhandler: n2cn0286 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.32:406]
+[2026-12-29T14:49:03.496] error:  mpi/pmix_v4: _errhandler: n2cn0258 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.32:65]
+[2026-12-29T14:49:03.498] error:  mpi/pmix_v4: _errhandler: n2cn0266 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.32:199]
+[2026-12-29T14:49:03.529] error:  mpi/pmix_v4: _errhandler: n2cn0282 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.32:259]
+srun: error: n2cn0286: tasks 384-511: Killed
+srun: error: n2cn0258: tasks 0-127: Killed
+srun: error: n2cn0266: tasks 128-255: Killed
+srun: error: n2cn0282: tasks 256-383: Killed
+== pr nodes 4 128x1 us 100 chunk 1
+[2026-12-29T14:49:29.766] error: *** STEP 35922895.33 ON n2cn0258 CANCELLED AT 2026-12-29T14:49:29 DUE to SIGNAL Killed ***
+[2026-12-29T14:49:31.066] error:  mpi/pmix_v4: _errhandler: n2cn0258 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.33:67]
+[2026-12-29T14:49:31.068] error:  mpi/pmix_v4: _errhandler: n2cn0266 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.33:178]
+[2026-12-29T14:49:31.070] error:  mpi/pmix_v4: _errhandler: n2cn0286 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.33:417]
+[2026-12-29T14:49:31.092] error:  mpi/pmix_v4: _errhandler: n2cn0282 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.33:272]
+srun: error: n2cn0286: tasks 384-511: Killed
+srun: error: n2cn0258: tasks 0-127: Killed
+srun: error: n2cn0266: tasks 128-255: Killed
+srun: error: n2cn0282: tasks 256-383: Killed
+== pr nodes 4 128x1 us 100 chunk 10
+[2026-12-29T14:49:57.343] error: *** STEP 35922895.34 ON n2cn0258 CANCELLED AT 2026-12-29T14:49:57 DUE to SIGNAL Killed ***
+[2026-12-29T14:49:58.642] error:  mpi/pmix_v4: _errhandler: n2cn0258 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.34:50]
+[2026-12-29T14:49:58.649] error:  mpi/pmix_v4: _errhandler: n2cn0286 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.34:421]
+[2026-12-29T14:49:58.654] error:  mpi/pmix_v4: _errhandler: n2cn0266 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.34:162]
+[2026-12-29T14:49:58.675] error:  mpi/pmix_v4: _errhandler: n2cn0282 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.34:325]
+srun: error: n2cn0266: tasks 128-255: Killed
+srun: error: n2cn0282: tasks 256-383: Killed
+srun: error: n2cn0286: tasks 384-511: Killed
+srun: error: n2cn0258: tasks 0-127: Killed
+== pr_env nodes 4 128x1 us 500 chunk 1
+RESULT   512   1   500.0     1024000    1.0000   15.0514  15.051   93.35   96.62
+[2026-12-29T14:50:24.884] error: *** STEP 35922895.35 ON n2cn0258 CANCELLED AT 2026-12-29T14:50:24 DUE to SIGNAL Killed ***
+[2026-12-29T14:50:26.178] error:  mpi/pmix_v4: _errhandler: n2cn0266 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.35:193]
+[2026-12-29T14:50:26.179] error:  mpi/pmix_v4: _errhandler: n2cn0286 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.35:435]
+[2026-12-29T14:50:26.190] error:  mpi/pmix_v4: _errhandler: n2cn0258 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.35:71]
+[2026-12-29T14:50:26.216] error:  mpi/pmix_v4: _errhandler: n2cn0282 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.35:320]
+srun: error: n2cn0286: tasks 384-511: Killed
+srun: error: n2cn0258: tasks 0-127: Killed
+srun: error: n2cn0282: tasks 256-383: Killed
+srun: error: n2cn0266: tasks 128-255: Killed
+== pr_env nodes 4 128x1 us 500 chunk 10
+RESULT   512   1   500.0     1024000    1.0000    1.0235   1.023    1.80    3.39
+RESULT   512   1   500.0     1024000    1.0000    1.0096   1.010    0.44    0.71
+RESULT   512   1   500.0     1024000    1.0000    1.0092   1.009    0.41    0.61
+== pr_env nodes 4 128x1 us 100 chunk 1
+[2026-12-29T14:51:04.150] error: *** STEP 35922895.37 ON n2cn0258 CANCELLED AT 2026-12-29T14:51:04 DUE to SIGNAL Killed ***
+[2026-12-29T14:51:05.447] error:  mpi/pmix_v4: _errhandler: n2cn0266 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.37:178]
+[2026-12-29T14:51:05.448] error:  mpi/pmix_v4: _errhandler: n2cn0286 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.37:402]
+[2026-12-29T14:51:05.452] error:  mpi/pmix_v4: _errhandler: n2cn0258 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.37:38]
+[2026-12-29T14:51:05.480] error:  mpi/pmix_v4: _errhandler: n2cn0282 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.37:281]
+srun: error: n2cn0266: tasks 128-255: Killed
+srun: error: n2cn0258: tasks 0-127: Killed
+srun: error: n2cn0282: tasks 256-383: Killed
+srun: error: n2cn0286: tasks 384-511: Killed
+== pr_env nodes 4 128x1 us 100 chunk 10
+RESULT   512   1   100.0     5120000    1.0000    6.9126   6.913   85.53   91.11
+RESULT   512   1   100.0     5120000    1.0000    6.8695   6.870   85.44   90.98
+[2026-12-29T14:51:31.679] error: *** STEP 35922895.38 ON n2cn0258 CANCELLED AT 2026-12-29T14:51:31 DUE to SIGNAL Killed ***
+[2026-12-29T14:51:32.976] error:  mpi/pmix_v4: _errhandler: n2cn0266 [1]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.38:188]
+[2026-12-29T14:51:32.977] error:  mpi/pmix_v4: _errhandler: n2cn0286 [3]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.38:423]
+[2026-12-29T14:51:32.981] error:  mpi/pmix_v4: _errhandler: n2cn0258 [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.38:83]
+[2026-12-29T14:51:33.013] error:  mpi/pmix_v4: _errhandler: n2cn0282 [2]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35922895.38:300]
+srun: error: n2cn0286: tasks 384-511: Killed
+srun: error: n2cn0266: tasks 128-255: Killed
+srun: error: n2cn0258: tasks 0-127: Killed
+srun: error: n2cn0282: tasks 256-383: Killed
+ALL_DONE
