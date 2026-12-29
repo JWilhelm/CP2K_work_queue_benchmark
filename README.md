@@ -9,7 +9,7 @@ Computed on Noctua 2 (128 cores per node, whole nodes) with Open MPI 5.0.8 and U
 |---|---|
 | `simple` | one counter on rank 0, memory window from `MPI_Win_create` (first version, slow) |
 | `allocate` | the same with `MPI_Win_allocate` |
-| `info` | the same with `MPI_Win_allocate` and the hint `acc_single_intrinsic` for Open MPI: branch [simple-work-queue](https://github.com/JWilhelm/cp2k/tree/simple-work-queue) (there also with checks of the MPI error codes) |
+| `info` | the same with `MPI_Win_allocate` and the hint `acc_single_intrinsic` for Open MPI: branch [simple-work-queue](https://github.com/JWilhelm/cp2k/tree/simple-work-queue) (there also with checks of the MPI error codes and a start value of the counter that does not depend on the memory model of MPI; `final` in `job4_*.out`) |
 | `pr` | pull request cp2k/cp2k#7518 |
 | `pr_env`, `hardware_atomics true` | with the environment variable `OMPI_MCA_osc_ucx_acc_single_intrinsic=true` |
 

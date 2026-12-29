@@ -1,0 +1,19 @@
+cpu-bind=MASK - n2cn0258, task  0  0 [4132403]: mask |BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB||BBBBBBBB|BBBBBBBB| set
+flatpak: /opt/software/pc2/EB-SW/software/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/libostree-1.so.1)
+flatpak: /opt/software/pc2/EB-SW/software/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/librpmio.so.9)
+
+Note: the module "tools/cURL/7.86.0-GCCcore-12.2.0" cannot be unloaded because
+it was not loaded.
+
+$HOME/.bashrc: line 57: cdcalc: command not found
+unittest final 16x8 exit 0
+== final nodes 4 16x8 us 500 chunk 1
+RESULT    64   8   500.0     1024000    1.0000    1.2452   1.245   19.43   22.15
+RESULT    64   8   500.0     1024000    1.0000    1.0178   1.018    1.46    1.70
+RESULT    64   8   500.0     1024000    1.0000    1.0177   1.018    1.46    1.71
+unittest final 128x1 exit 0
+== final nodes 4 128x1 us 500 chunk 1
+RESULT   512   1   500.0     1024000    1.0000    1.0337   1.034    2.94    4.76
+RESULT   512   1   500.0     1024000    1.0000    1.0158   1.016    1.27    1.59
+RESULT   512   1   500.0     1024000    1.0000    1.0180   1.018    1.49    2.06
+ALL_DONE
